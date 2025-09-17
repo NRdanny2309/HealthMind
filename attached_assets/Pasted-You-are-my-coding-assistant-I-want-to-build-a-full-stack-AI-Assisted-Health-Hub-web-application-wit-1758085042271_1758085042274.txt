@@ -1,0 +1,88 @@
+You are my coding assistant. I want to build a full-stack AI-Assisted Health Hub web application with **frontend (React + Tailwind)** and **backend (FastAPI)**. 
+
+Follow these instructions carefully:
+
+1. **Create the folder structure exactly as follows:**
+
+ai_health_hub/
+│
+├─ backend/
+│   ├─ app.py                        # FastAPI app with endpoints
+│   ├─ medicine_model.py             # CRUD operations for medicine store (use local JSON dataset)
+│   ├─ models/
+│   │   ├─ symptom_checker_model.py  # Placeholder for Symptom Checker ML model
+│   │   ├─ report_analyzer_model.py  # Placeholder for Report Analyzer OCR/NLP
+│   │   └─ (placeholder ML models, e.g., symptom_checker_prod.pkl)
+│   ├─ data/
+│   │   └─ medicines.json             # Local JSON dataset for medicine store
+│   └─ temp_files/                   # Temporary folder for uploaded reports
+│
+├─ frontend/
+│   ├─ package.json
+│   ├─ tailwind.config.js
+│   ├─ src/
+│   │   ├─ index.js
+│   │   ├─ App.jsx
+│   │   ├─ pages/
+│   │   │   ├─ MedicineStore.jsx
+│   │   │   ├─ SymptomChecker.jsx
+│   │   │   └─ ReportAnalyzer.jsx
+│   │   ├─ components/
+│   │   │   ├─ MedicineCard.jsx
+│   │   │   ├─ MedicineList.jsx
+│   │   │   ├─ AddMedicineForm.jsx
+│   │   │   ├─ SymptomForm.jsx
+│   │   │   ├─ ReportUploadForm.jsx
+│   │   │   └─ Shared components (Buttons, Inputs, etc.)
+│   │   └─ assets/
+│   │       ├─ images/
+│   │       ├─ icons/
+│   │       └─ styles/
+│   │           └─ global.css
+│
+├─ requirements.txt                  # Python dependencies
+├─ package.json                      # Node dependencies
+├─ README.md
+└─ .gitignore
+
+2. **Backend Requirements**
+- Create FastAPI endpoints:
+  - `/predict-disease` → placeholder that will call Symptom Checker
+  - `/analyze-report` → placeholder for Report Analyzer
+  - `/add-medicine` → add medicine to local JSON dataset
+  - `/medicines` → return all medicines
+  - `/search-medicines` → search medicines by name
+- Include temporary folders and JSON dataset files.
+- Leave placeholders where ML/OCR code will go.
+
+3. **Frontend Requirements**
+- Build **React + Tailwind** app with pages for:
+  - Symptom Checker
+  - Report Analyzer
+  - Medicine Store
+- Include reusable components:
+  - MedicineCard, MedicineList, AddMedicineForm
+  - SymptomForm, ReportUploadForm
+- Integrate frontend with backend endpoints (fetch requests) but leave ML model execution placeholders.
+
+4. **ML Model & OCR Placeholders**
+- In `backend/models/`:
+  - `symptom_checker_model.py` → placeholder for XGBoost or sklearn model code
+  - `report_analyzer_model.py` → placeholder for OCR + NLP summarization code
+  - Leave dummy `.pkl` or model files so frontend/backend can reference them.
+
+5. **Final Requirements**
+- The project must be **production-level ready**, with proper folder structure and clean code.
+- All endpoints and frontend pages must be wired so later filling in the ML models will immediately make them functional.
+- Ensure folders like `temp_files/` and `data/` exist.
+- Do NOT add actual ML model code yet; only placeholders and integration points.
+
+6. **Output**
+- Give me the full folder structure with all files created.
+- Include boilerplate backend code with endpoints.
+- Include frontend boilerplate with pages and components.
+- Include placeholders for models, OCR, and medicine dataset.
+
+---
+
+Build this as a **fully functional skeleton project** so that I can later add the ML and OCR model code into it.
